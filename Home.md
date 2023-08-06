@@ -6,7 +6,7 @@ Listing and description of Essential Variables for the Southern Ocean. The focus
 
 ### Marine
 
-* Genetic composition
+* [Genetic composition](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Genetic-Composition)
 * Species populations
 * Species traits
 * Community composition

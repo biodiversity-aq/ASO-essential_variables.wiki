@@ -6,9 +6,9 @@ Listing and description of Essential Variables for the Southern Ocean. The focus
 
 ### Marine
 
-Genetic composition
-Species populations
-Species traits
-Community composition
-Ecosystem structure
-Ecosystem function
+* Genetic composition
+* Species populations
+* Species traits
+* Community composition
+* Ecosystem structure
+* Ecosystem function

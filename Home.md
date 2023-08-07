@@ -4,11 +4,11 @@ Listing and description of Essential Variables for the Southern Ocean. The focus
 
 ## Essential Biodiversity Variables
 
-### Marine EBV Classes
+### Marine
 
 * [Genetic composition](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Genetic-Composition)
 * [Species populations](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-Populations)
-* Species traits
+* [Species traits](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-Traits)
 * Community composition
 * Ecosystem structure
 * Ecosystem function

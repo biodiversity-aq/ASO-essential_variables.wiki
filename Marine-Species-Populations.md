@@ -1,6 +1,6 @@
 # Overview of the EBV Names for marine - Species Populations
 
-* Species distributions of marine fishes
+* [Species distributions of marine fishes](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-distributions-of-marine-fishes)
 
 * Species abundances of marine commercial fish species and long distance migratory fish
 

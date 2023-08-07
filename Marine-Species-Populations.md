@@ -14,4 +14,4 @@
 
 * [Species distributions of benthic marine invertebrates](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-species-distributions-of-benthic-marine-invertebrates)
 
-* Species distributions of invasive alien marine taxa of Southern Ocean concern
+* [Species distributions of invasive alien marine taxa of Southern Ocean concern](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-species-distributions-of-invasive-alien-marine-taxa-of-Southern-Ocean-concern)

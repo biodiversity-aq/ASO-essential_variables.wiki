@@ -8,10 +8,10 @@
 
 * [Species distributions of marine birds](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-distributions-of-marine-birds)
 
-* [Species distributions of marine mammals](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Species-distributions-of-marine-mammals)
+* [Species distributions of marine mammals](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-distributions-of-marine-mammals)
 
-* Distributions of marine species nesting grounds, colonies, nursery areas
+* [Distributions of marine species nesting grounds, colonies, nursery areas](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Distributions-of-marine-species-nesting-grounds,-colonies,-nursery-areas)
 
-* Species distributions of benthic marine invertebrates
+* [Species distributions of benthic marine invertebrates](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-species-distributions-of-benthic-marine-invertebrates)
 
 * Species distributions of invasive alien marine taxa of Southern Ocean concern

@@ -2,7 +2,7 @@
 
 * [Species distributions of marine fishes](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-distributions-of-marine-fishes)
 
-* Species abundances of marine commercial fish species and long distance migratory fish
+* [Species abundances of marine commercial fish species](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Species-abundances-of-marine-commercial-fish-species)
 
 * Species distributions of marine birds
 

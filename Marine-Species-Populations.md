@@ -4,12 +4,12 @@
 
 * [Species abundances of marine commercial fish species](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Species-abundances-of-marine-commercial-fish-species)
 
-* Species distributions of marine birds(https://github.com/biodiversity-aq/SO-essential_variables/wiki/
+* [Species distributions of marine birds](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-distributions-of-marine-birds)
 
 * Species distributions of marine mammals
 
-* Distributions of marine turtle species nesting grounds
+* Distributions of marine species nesting grounds
 
 * Species distributions of benthic marine invertebrates
 
-* Species distributions of invasive alien marine taxa of European concern
+* Species distributions of invasive alien marine taxa of Southern Ocean concern

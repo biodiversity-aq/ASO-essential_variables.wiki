@@ -10,7 +10,7 @@ Definition | The estimated count of individuals of commercially relevant marine 
 Metric | Estimated count of individualsModeled relative abundance
 Spatial resolution unit | 50 × 50 km – 200 × 200 km
 Temporal resolution unit | 1 year
-Taxonomic scope | Commercial marine fish species listed in the Common Fisheries Policy
+Taxonomic scope | Commercial marine fish species listed by CCAMLR
 Which EESVs can be deduced from this EBV? | Biomass provisioning services
 
 

@@ -8,9 +8,9 @@
 
 * [Species distributions of marine birds](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-distributions-of-marine-birds)
 
-* Species distributions of marine mammals
+* [Species distributions of marine mammals](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Species-distributions-of-marine-mammals)
 
-* Distributions of marine species nesting grounds
+* Distributions of marine species nesting grounds, colonies, nursery areas
 
 * Species distributions of benthic marine invertebrates
 

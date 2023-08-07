@@ -1,10 +1,7 @@
 # Overview of the EBV Names for marine - Species Populations
 
+### Species Distributins
 * [Species distributions of marine fishes](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-distributions-of-marine-fishes)
-
-* [Species abundances of marine commercial fish species](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Species-abundances-of-marine-commercial-fish-species)
-
-* [Species abundances of marine commercial invertebrate species](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Species-abundances-of-marine-commercial-invertebrate-species)
 
 * [Species distributions of marine birds](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-distributions-of-marine-birds)
 
@@ -15,3 +12,9 @@
 * [Species distributions of benthic marine invertebrates](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-species-distributions-of-benthic-marine-invertebrates)
 
 * [Species distributions of invasive alien marine taxa of Southern Ocean concern](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-species-distributions-of-invasive-alien-marine-taxa-of-Southern-Ocean-concern)
+
+### Species Abundances
+
+* [Species abundances of marine commercial fish species](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Species-abundances-of-marine-commercial-fish-species)
+
+* [Species abundances of marine commercial invertebrate species](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Species-abundances-of-marine-commercial-invertebrate-species)

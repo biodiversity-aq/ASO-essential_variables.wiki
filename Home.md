@@ -8,3 +8,7 @@ Listing and description of Essential Variables for the Southern Ocean. The focus
 
 ## [Essential Climate Variables](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Essential-Climate-Variables)
 
+## [ecosystem Essential Ocean Variables](https://doi.org/10.1016/j.jmarsys.2016.05.003)
+
+## [Essential ecosystem service variables](https://doi.org/10.1016/j.cosust.2022.101152)
+

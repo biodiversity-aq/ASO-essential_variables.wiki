@@ -30,7 +30,7 @@
 
 * Sea state
 * Ocean surface stress
-* Sea ice
+* [Sea ice](https://goosocean.org/document/17464)
 * Sea surface height
 * Sea surface temperature
 * Subsurface temperature

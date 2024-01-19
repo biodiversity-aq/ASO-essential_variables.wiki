@@ -5,7 +5,7 @@ Key | Value
 EV | EBV
 Realm | Marine
 EBV class | Genetic composition
-EBV name | Intraspecific genetic richness of top predators
+EBV name | Number of genetic units for top predators
 Step in identification process | TDB
 Definition | Number of genetic lineages/unit s within a species (https: //onlinelibrary .wiley. com/doi/full/1 0.1111/brv. 12852)
 Metric | Number of distinct evolutionarily significant units or management units

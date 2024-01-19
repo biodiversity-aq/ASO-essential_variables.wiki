@@ -11,5 +11,5 @@ Definition | TDB
 Metric | ug/L
 Spatial resolution unit | TDB
 Temporal resolution unit | TDB
-Taxonomic scope | 
-Which EESVs can be deduced from this EBV? | 
+Taxonomic scope | TDB
+Which EESVs can be deduced from this EBV? | TDB

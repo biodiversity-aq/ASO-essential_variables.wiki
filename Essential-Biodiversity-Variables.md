@@ -7,4 +7,4 @@
 * [Species traits](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-Traits)
 * [Community composition](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Community-composition)
 * [Ecosystem structure](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Ecosystem-structure)
-* [Marine Ecosystem function](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Ecosystem-function)
+* [Marine ecosystem function](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Ecosystem-function)

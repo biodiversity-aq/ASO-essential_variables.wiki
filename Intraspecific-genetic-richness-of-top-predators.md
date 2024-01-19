@@ -11,5 +11,5 @@ Definition | Count of the number of alleles in a population
 Metric | Allelic richness, nucleotide diversity (π) 
 Spatial resolution unit | Within each population of a species
 Temporal resolution unit | (Should reflect generation time of focal species to detect meaningful change ?)
-Taxonomic/ ecosystem focus group | Marine mammals, Marine birds,Predatory marine fish (?),Predatory invertebrates (?), Cephalopods
+Taxonomic/ ecosystem focus group | Marine mammals, Marine birds, Predatory marine fish (?), Predatory invertebrates (?), Cephalopods
 Which EESVs can be deduced from this EBV? | TDB

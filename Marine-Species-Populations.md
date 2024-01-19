@@ -13,7 +13,7 @@
 
 * [Species distributions of invasive alien marine taxa of Southern Ocean concern](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-species-distributions-of-invasive-alien-marine-taxa-of-Southern-Ocean-concern)
 
-* [Species distributions of marine top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-distributions-of-marine-top-predators)
+* [Species distributions of marine top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Species-distributions-of-marine-top-predators)
 
 ### Species Abundances
 
@@ -21,5 +21,5 @@
 
 * [Species abundances of marine commercial invertebrate species](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Species-abundances-of-marine-commercial-invertebrate-species)
 
-* [Species abundances of marine top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-abundances-of-marine-top-predators)
+* [Species abundances of marine top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Species-abundances-of-marine-top-predators)
 

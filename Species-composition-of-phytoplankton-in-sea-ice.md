@@ -9,7 +9,7 @@ EBV name | Species composition of phytoplankton in sea ice
 Step in identification process | Microscope analysis, eDNA
 Definition | 
 Metric | % (mass per mass)
-Spatial resolution unit | In ice : Vert: cm; Horizontal: m (local ecosystem studies)
+Spatial resolution unit | In ice : Vertical : cm; Horizontal: m (local ecosystem studies)
 Temporal resolution unit | Seasonal – 1 year
 Taxonomic scope | TBD
 Which EESVs can be deduced from this EBV? |

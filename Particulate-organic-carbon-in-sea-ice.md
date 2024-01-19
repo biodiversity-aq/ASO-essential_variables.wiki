@@ -3,7 +3,7 @@
 Key | Value
 -- | --
 EV | EBV
-Realm | Marine
+Realm | Sea ice, Snow cover, Platelet layer, Leads in sea ice
 EBV class | Ecosystem function
 EBV name | Particulate organic carbon in sea ice
 Step in identification process | HPLC, elemental analysis (combustion)

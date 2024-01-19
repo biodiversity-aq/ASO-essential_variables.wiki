@@ -1,6 +1,6 @@
 # Overview of the EBV Names for marine - Species Populations
 
-### Species Distributins
+### Species Distributions
 * [Species distributions of marine fishes](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-distributions-of-marine-fishes)
 
 * [Species distributions of marine birds](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-distributions-of-marine-birds)

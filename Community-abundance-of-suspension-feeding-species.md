@@ -1,11 +1,11 @@
-# Community abundance of suspension feeder species
+# Community abundance of suspension feeding species
 
 Key | Value
 -- | --
 EV | EBV
 Realm | Marine
 EBV class | Community composition
-EBV name | Community abundance of suspension feeder species
+EBV name | Community abundance of suspension feeding species
 Step in identification process | TDB
 Definition | TDB
 Metric | Percentage cover

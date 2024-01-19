@@ -8,7 +8,7 @@ EBV class | Ecosystem structure
 EBV name | Total living cover
 Step in identification process | Benthic imagery
 Definition | Total living cover
-Metric | % * live/dead * substrate types
+Metric | live/dead %
 Spatial resolution unit | TDB
 Temporal resolution unit | TDB
 Taxonomic/ ecosystem focus group | TDB

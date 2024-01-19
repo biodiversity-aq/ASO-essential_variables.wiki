@@ -3,7 +3,7 @@
 Key | Value
 -- | --
 EV | EBV
-Realm | Marine
+Realm | Sea ice, Snow cover, Platelet layer, Leads in sea ice
 EBV class | Community Composition
 EBV name | Species composition of phytoplankton in sea ice
 Step in identification process | Microscope analysis, eDNA

@@ -2,8 +2,6 @@
 
 ### Genetic Diversity 
 * [Genetic diversity of selected marine taxa](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Genetic-diversity-of-selected-marine-taxa)
-* [Plankton species richness](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Plankton-species-richness)
-* [Plankton species diversity](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Plankton-species-diversity)
 * [Intraspecific genetic richness of top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Intraspecific-genetic-richness-of-top-predators)
 * [Intraspecific genetic evenness of top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Intraspecific-genetic-evenness-of-top-predators)
 

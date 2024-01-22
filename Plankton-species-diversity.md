@@ -4,7 +4,7 @@ Key | Value
 -- | --
 EV | EBV
 Realm | Marine
-EBV class | Genetic composition
+EBV class | Community composition
 EBV name | Genetic diversity of selected marine taxa
 Step in identification process | TDB
 Definition | Diversity based on morphology of marine plankton in the Southern Ocean within contiguous spatial units (horizontal and vertical grid cells) over time

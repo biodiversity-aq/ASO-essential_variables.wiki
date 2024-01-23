@@ -15,6 +15,8 @@
 
 * [Species distributions of marine top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Species-distributions-of-marine-top-predators)
 
+* [Genomic composition of benthos](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Genomic-composition-of-benthos)
+
 ### Species Abundances
 
 * [Species abundances of marine commercial fish species](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Species-abundances-of-marine-commercial-fish-species)

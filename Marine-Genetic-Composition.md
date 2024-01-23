@@ -6,7 +6,7 @@
 * [Intraspecific genetic evenness of top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Intraspecific-genetic-evenness-of-top-predators)
 
 ### Genetic differentiation (number of genetic units and genetic distance)
-* [Genomic composition](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Genomic-composition)
+* [Genomic composition of benthos](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Genomic-composition)
 * [Number of genetic units for top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Number-of-genetic-units-for-top-predators)
 * [Differentiation between units for top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Differentiation-between-units-for-top-predators)
 

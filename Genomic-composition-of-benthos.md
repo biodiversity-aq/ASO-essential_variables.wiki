@@ -6,7 +6,7 @@ EV | EBV
 Realm | Marine
 EBV class | Genetic composition
 EBV name | Genomic composition of benthos
-Step in identification process | Nucleotide sequencing of environmental DNA (water? sediment?)
+Step in identification process | Environmental DNA sequencing (water? sediment?)
 Definition | Taxonomic description of species present in a sample
 Metric | Abundance? Richness/Evenness?
 Spatial resolution unit | Local? Regional?

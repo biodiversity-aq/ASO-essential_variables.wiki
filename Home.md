@@ -4,10 +4,9 @@ Listing and description of Essential Variables for the Southern Ocean. The focus
 
 For a general overview of Essential Variables, look at the [EarthDATA backgrounder on Essential Variables](https://www.earthdata.nasa.gov/learn/backgrounders/essential-variables).
 
-Essential variables (EV) are variables that are known to be important for detecting and monitoring a specific aspect of the Earth system. 
-As a shared set of reliable and consistent measures, as well as standards for data collection and distribution, EVs enable data usability across numerous platforms and agencies. 
+"Essential variables (EV) are variables that are known to be important for detecting and monitoring a specific aspect of the Earth system. As a shared set of reliable and consistent measures, as well as standards for data collection and distribution, EVs enable data usability across numerous platforms and agencies." 
 
-Field where such Essential Variables have been developed include Oceanography (EOV), climatology (ECV), and biodiversity (EBV). While they all have specific variables for their domain, various variables are shared between the different domains and many of these are interlinked.
+Fields where such Essential Variables have been developed include Oceanography (EOV), climatology (ECV), and biodiversity (EBV). While they all have specific variables for their domain, various variables are shared between the different domains and many of these are interlinked.
 
 
 ### [Essential Biodiversity Variables](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Essential-Biodiversity-Variables)

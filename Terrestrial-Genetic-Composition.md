@@ -10,6 +10,7 @@
 * [Alpha diversity for photosynthetic organisms (vascular plants, mosses, liverworts and lichens)](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Alpha-diversity-for-photosynthetic-organisms)
 * [Community composition of vegetation, macro and micro invertebrates (regional occurrences, alpha diversity)](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Community-composition-of-vegetation-and-invertebrates)
 * [Regional species inventories for plants, micro/macro invertebrates, and lichens](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Regional-species-inventories)
+* [Beta diversity of plants, micro/macro invertebrates, and lichens](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Beta-diversity-of-plants,-micro/macro-invertebrates,-and-lichens)
 
 ### Trait Diversity
 * [Functional traits for plants, micro/macro invertebrates, and lichens](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Functional-traits-for-plants-and-invertebrates)

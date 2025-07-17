@@ -2,7 +2,7 @@
 
 Key | Value
 -- | --
-ID | Eco_CC_div_plan_lich_TE
+ID | Eco_CC_div_plan_lich_inve_TE
 EV | EBV
 Realm | Terrestrial
 EV class | Community composition

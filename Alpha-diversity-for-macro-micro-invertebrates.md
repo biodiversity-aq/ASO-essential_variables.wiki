@@ -7,7 +7,7 @@ EV | EBV
 Realm | Terrestrial
 EV class | Community composition
 EV name | Taxonomic/phylogenetic diversity
-Step in identification process | TDB
+Step in identification process | To be completed
 Definition | To be completed
 Metric | To be completed
 Spatial resolution unit | To be completed

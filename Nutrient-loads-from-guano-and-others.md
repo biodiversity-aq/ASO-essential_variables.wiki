@@ -15,4 +15,4 @@ Temporal resolution unit | To be completed
 Taxonomic/ecosystem focus group | Birds and Marine Mammals
 EV relevance | Guano is an important variable driving plant and invertebrate communites, proxy of habitat suitabilitiy
 Data required | Satellite/drone imagery, ground truth
-Possible data sources and resources | Antarctic Digital Database
+Possible data sources and resources | To be completed

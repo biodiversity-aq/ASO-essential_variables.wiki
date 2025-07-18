@@ -18,3 +18,4 @@
 
 ### Interaction Diversity
 * [Biotic interactions of all plants, micro/macro invertebrates, and lichens](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Biotic-interactions-of-all-plants-micro-macro-invertebrates-and-lichens)
+* [Biotic interactions for all microorganisms](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Biotic-interactions-for-all-microorganisms)

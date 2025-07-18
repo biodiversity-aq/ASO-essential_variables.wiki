@@ -17,6 +17,7 @@
 
 ### Trait Diversity
 * [Functional traits for plants, micro macro invertebrates, and lichens](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Functional-traits-for-plants-and-invertebrates)
+* [Trait diversity of selected microorganisms taxa](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Trait-diversity-of-selected-microorganisms-taxa)
 
 ### Interaction Diversity
 * [Biotic interactions of all plants, micro/macro invertebrates, and lichens](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Biotic-interactions-of-all-plants-micro-macro-invertebrates-and-lichens)

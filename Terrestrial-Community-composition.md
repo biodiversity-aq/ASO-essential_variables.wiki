@@ -4,6 +4,7 @@
 * [Parasite load of birds and marine mammals](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Parasite-load-of-birds-and-marine-mammals)
 * [Biomass of birds and marine mammals](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Biomass-of-birds-and-marine-mammals)
 * [Disease occurrence for birds and marine mammals](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Disease-occurrence-for-birds-and-marine-mammals)
+* [Genetic diversity of selected microorganisms taxa](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Genetic-diversity-of-selected-microorganisms-taxa)
 
 ### Taxonomic/Phylogenetic Diversity
 * [Alpha diversity for macro/micro invertebrates](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Alpha-diversity-for-macro-micro-invertebrates)

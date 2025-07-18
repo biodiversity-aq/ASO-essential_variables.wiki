@@ -8,7 +8,7 @@ Realm | Terrestrial
 EV class | Ecosystem functioning
 EV name | Primary productivity
 Step in identification process | To be completed
-Definition | TTo be completed
+Definition | To be completed
 Metric | To be completed
 Spatial resolution unit | Local (1x1 m)
 Temporal resolution unit | At least once / one year

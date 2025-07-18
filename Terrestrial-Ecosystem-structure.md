@@ -2,7 +2,7 @@
 
 ### Live Cover Fraction
 * [Vegetation cover (all plants and lichens)](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Vegetation-cover-all-plants-and-lichens)
-* [Live cover structure (all microorganisms)?](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Live-cover-structure-all-microorganism-?-)
+* [Live cover structure (all microorganisms)](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Live-cover-structure-all-microorganism)
 
 ### Ecosystem Distribution
 * [Ecosystem distribution (all plants, micro/macro invertebrates, and lichens, Birds and Marine Mammals)](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Ecosystem-distribution-all-plants-micro-macro-invertebrates-and-lichens-Birds-and-Marine-Mammals)

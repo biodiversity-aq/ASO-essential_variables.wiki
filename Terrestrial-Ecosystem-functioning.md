@@ -2,6 +2,7 @@
 
 ### Primary productivity
 * [Primary productivity of all plants, micro/macro invertebrates, and lichens](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Primary-productivit-of-all-plants-micro-macro-invertebrates-and-lichens)
+* [Primary productivity of all microorganisms](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Primary-productivity-of-all-microorganisms)
 ### Ecosystem phenology
 
 ### Ecosystem disturbances

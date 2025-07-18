@@ -12,4 +12,4 @@
 
 ### Ecosystem Vertical Profile
 * [Ecosystem trophic function of all plants, micro/macro invertebrates, and lichens](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Ecosystem-trophic-function-of-all-plants-micro-macro-invertebrates-and-lichens)
-* [Ecosystem vertical profile (all microorganisms)?](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Ecosystem-vertical-profile-all-microorganisms-?)
+* [Ecosystem vertical profile (all microorganisms)](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Ecosystem-vertical-profile-all-microorganisms)

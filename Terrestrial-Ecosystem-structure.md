@@ -7,7 +7,7 @@
 ### Ecosystem distribution
 * [Ecosystem distribution (all plants, micro/macro invertebrates, and lichens, Birds and Marine Mammals)](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Ecosystem-distribution-all-plants-micro-macro-invertebrates-and-lichens-Birds-and-Marine-Mammals)
 * [Ecosystem structure for all microorganisms](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Ecosystem-structure-for-all-microorganisms)
-* [Nutrient loads from guano, etc](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Nutrient-loads-from-guano-etc)
+* [Nutrient loads from guano (and others)](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Nutrient-loads-from-guano-and-others)
 * [Total ice free area](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Total-ice-free-area)
 
 ### Ecosystem Vertical Profile

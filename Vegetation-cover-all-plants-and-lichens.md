@@ -1,4 +1,4 @@
-# Vegetation cover all plants and lichens
+# Vegetation cover (all plants and lichens)
 
 Key | Value
 -- | --

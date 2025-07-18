@@ -20,7 +20,7 @@
 - [Species traits](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Terrestrial-Species-Traits)
 - [Community composition](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Terrestrial-Community-composition)
 - [Ecosystem structure](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Terrestrial-Ecosystem-structure)
-- [Marine ecosystem function](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Terrestrial-Ecosystem-function)
+- [Ecosystem functioning](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Terrestrial-Ecosystem-functioning)
 
 ---
 

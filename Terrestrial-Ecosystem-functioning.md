@@ -1,7 +1,7 @@
 # Overview of the EV Names for Terrestrial - Ecosystem functioning
 
 ### Primary productivity
-
+* [Primary productivity of all plants, micro/macro invertebrates, and lichens](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Primary-productivit-of-all-plants-micro-macro-invertebrates-and-lichens)
 ### Ecosystem phenology
 
 ### Ecosystem disturbances

@@ -17,4 +17,4 @@
 * [Effective population size (Microeucaryotes)](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Effective-population-size-Microeucaryotes)
 
 ### Inbreeding
-* [Inbreeding of top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Inbreeding-of-top-predators)
+* [Inbreeding of top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Terrestrial-Inbreeding-of-top-predators)

@@ -4,7 +4,7 @@
 
 [Overview table](https://github.com/biodiversity-aq/ASO-essential_variables/wiki/Essential-Biodiversity-Variables/wiki/Master-EBV-List) holding all .. EV definitions in one view.
 
-# Marine (currently in update)
+# Marine (to be soon updated)
 
 - [Genetic composition](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Genetic-Composition)
 - [Species populations](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Marine-Species-Populations)

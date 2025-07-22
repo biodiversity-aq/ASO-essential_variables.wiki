@@ -6,6 +6,8 @@
 * [Disease occurrence for birds and marine mammals](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Disease-occurrence-for-birds-and-marine-mammals)
 * [Genetic diversity of selected microorganisms taxa](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Genetic-diversity-of-selected-microorganisms-taxa)
 
+---
+
 ### Taxonomic/Phylogenetic Diversity
 * [Alpha diversity for macro/micro invertebrates](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Alpha-diversity-for-macro-micro-invertebrates)
 * [Alpha diversity for photosynthetic organisms (vascular plants, mosses, liverworts and lichens)](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Alpha-diversity-for-photosynthetic-organisms)
@@ -14,10 +16,13 @@
 * [Beta diversity of plants, micro/macro invertebrates, and lichens](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Beta-diversity-of-plants-micro-macro-invertebrates-and-lichens)
 * [Taxonomic diversity of selected microorganisms taxa](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Taxonomic-diversity-of-selected-microorganisms-taxa)
 
+---
 
 ### Trait Diversity
 * [Functional traits for plants, micro macro invertebrates, and lichens](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Functional-traits-for-plants-and-invertebrates)
 * [Trait diversity of selected microorganisms taxa](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Trait-diversity-of-selected-microorganisms-taxa)
+
+---
 
 ### Interaction Diversity
 * [Biotic interactions of all plants, micro/macro invertebrates, and lichens](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Biotic-interactions-of-all-plants-micro-macro-invertebrates-and-lichens)

@@ -2,7 +2,7 @@
 
 Key | Value
 -- | --
-ID | Spp_GC_div_bird_mamm_TE
+ID | Spp_GC_str_bird_mamm_TE
 EV | EBV
 Realm | Terrestrial
 EV class | Genetic composition

@@ -1,4 +1,4 @@
-# Genetic diversity richness of plants, lichen, macro and micro invertebrates
+# Genetic diversity richness of plants, lichens, macro and micro invertebrates
 
 Key | Value
 -- | --

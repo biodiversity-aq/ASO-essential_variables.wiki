@@ -2,17 +2,17 @@
 
 Key | Value
 -- | --
-ID | Spp_CC_abn_bird_mamm_TE
+ID | Spp_CC_abn_bird_mamm_micr_TE
 EV | EBV
 Realm | Terrestrial
-EV class | Community composition
-EV name | Community abundance 
+EV class | Genetic composition
+EV name | Effective population size
 Step in identification process | To be completed
-Definition | The total parasite load of birds and mammals at breeding colonies, haul-outs or nursery sites
+Definition | To be completed
 Metric | To be completed
-Spatial resolution unit | Same as host populations
-Temporal resolution unit | Every few years 
-Taxonomic/ecosystem focus group | All birds and marine mammals
-EV relevance | Measure of population health, prevalence may provide more informative insights than abundance in parasitology
-Data required | Parasite counts
-Possible data sources and resources | National programmes, microscopy, DNA (for qPCR)
+Spatial resolution unit | Local (1x1 m)
+Temporal resolution unit | At least once / one year
+Taxonomic/ecosystem focus group | Microeucaryotes
+EV relevance | Bloom defined by cell density; threshold not yet standardized
+Data required | DNA sequences (mitochondrial markers)
+Possible data sources and resources | SNP panel, whole genome sequencing

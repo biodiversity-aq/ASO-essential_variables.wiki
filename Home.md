@@ -15,7 +15,7 @@
 
 # Terrestrial
 
-- [Genetic composition (current)](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Terrestrial-Genetic-Composition)
+- [Genetic composition](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Terrestrial-Genetic-Composition)
 - [Species populations](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Terrestrial-Species-Populations)
 - [Species traits](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Terrestrial-Species-Traits)
 - [Community composition](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Terrestrial-Community-composition)

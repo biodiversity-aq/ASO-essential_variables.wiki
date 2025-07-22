@@ -16,6 +16,5 @@
 * [Species abundances for all microorganisms](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Species-abundances-for-all-microorganisms)
 * [Annual survival and recruitment for all birds and marine mammals](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Annual-survival-and-recruitment-for-all-birds-and-marine-mammals)
 * [Species abundances for all microorganisms](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Species-abundances-for-all-microorganisms)
-* [Annual survival and recruitment for all birds and marine mammals](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Annual-survival-and-recruitment-for-all-birds-and-marine-mammals)
 * [Population size or abundance for birds and marine mammals](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Population-size-or-abundance-for-birds-and-marine-mammals)
 * [Abundance of marine mammals at haul-outs](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Abundance-of-marine-mammals-at-haul-outs)

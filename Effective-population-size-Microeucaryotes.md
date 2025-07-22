@@ -8,7 +8,7 @@ Realm | Terrestrial
 EV class | Genetic composition
 EV name | Effective population size
 Step in identification process | To be completed
-Definition | The total parasite load of birds and mammals at breeding colonies, haul-outs or nursery sites
+Definition | To be completed
 Metric | To be completed
 Spatial resolution unit | Local (1x1 m)
 Temporal resolution unit | At least once / one year

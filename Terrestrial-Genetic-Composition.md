@@ -10,7 +10,7 @@
 
 ### Genetic differentiation (number of genetic units and genetic distance)
 * [Differentiation between units (Birds and Marine Mammals)](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Differentiation-between-units-Bird-and-Marine-Mammals)
-* [Genetic differentiation (Microeucaryotes)](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Genetic-differentiation-size-Microeucaryotes)
+* [Genetic differentiation (Microeucaryotes)](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Genetic-differentiation-Microeucaryotes)
 
 ### Effective population size
 * [Effective population size (Birds and Marine Mammals)](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Effective-population-size-Birds-and-Marine-Mammals)

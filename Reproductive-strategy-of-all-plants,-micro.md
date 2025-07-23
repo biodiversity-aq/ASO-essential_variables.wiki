@@ -8,7 +8,7 @@ Realm | Terrestrial
 EV class | Species traits
 EV name | Reproduction
 Step in identification process | To be completed
-Definition |  Description of reproduction strategies (asexual to sexual, annual,  biannual), fitness
+Definition | Description of reproduction strategies (asexual to sexual, annual,  biannual), fitness
 Metric | To be completed
 Spatial resolution unit | To be completed
 Temporal resolution unit | To be completed

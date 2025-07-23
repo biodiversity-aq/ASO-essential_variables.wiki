@@ -2,7 +2,7 @@
 
 Key | Value
 -- | --
-ID | Spp_ST_comp_bird_TE
+ID | Spp_ST_com_bird_TE
 EV | EBV
 Realm | Terrestrial
 EV class | Species traits

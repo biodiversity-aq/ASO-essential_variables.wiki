@@ -2,7 +2,7 @@
 
 Key | Value
 -- | --
-ID | Spp_ST_pro_plan_inve_lich_TE
+ID | Spp_ST_pro_micr_TE
 EV | EBV
 Realm | Terrestrial
 EV class | Species traits

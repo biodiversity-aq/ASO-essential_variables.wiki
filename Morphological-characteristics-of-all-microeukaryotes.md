@@ -8,7 +8,7 @@ Realm | Terrestrial
 EV class | Species traits
 EV name | Morphology
 Step in identification process | To be completed
-Definition | Duration of attendance at nursery sites
+Definition | To be completed
 Metric | To be completed
 Spatial resolution unit | Local (1x1 m) except remote sensing, where it is larger
 Temporal resolution unit | At least once / one year

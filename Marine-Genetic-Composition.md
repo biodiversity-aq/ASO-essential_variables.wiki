@@ -5,11 +5,18 @@
 * [Intraspecific genetic richness of top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Intraspecific-genetic-richness-of-top-predators)
 * [Intraspecific genetic evenness of top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Intraspecific-genetic-evenness-of-top-predators)
 
+---
+
 ### Genetic differentiation (number of genetic units and genetic distance)
 * [Number of genetic units for top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Number-of-genetic-units-for-top-predators)
 * [Differentiation between units for top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Differentiation-between-units-for-top-predators)
 
+---
+
 ### Effective population size
 * [Effective population size of top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Effective-population-size-of-top-predators)
+
+---
+
 ### Inbreeding
 * [Inbreeding of top-predators](https://github.com/biodiversity-aq/SO-essential_variables/wiki/Inbreeding-of-top-predators)

@@ -1,4 +1,4 @@
-# Degree of soundscape disturbance (anthropogenic)
+# Degree of anthropogenic soundscape disturbance
 
 Key | Value
 -- | --

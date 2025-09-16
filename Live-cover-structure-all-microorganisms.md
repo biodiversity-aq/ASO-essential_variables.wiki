@@ -1,4 +1,4 @@
-# Live cover structure (all microorganism) ?
+# Live cover structure (all microorganisms) ?
 
 Key | Value
 -- | --
